@@ -8,8 +8,7 @@
 
     <application
         android:label="arrizo_dashcam_pro"
-        android:name="${applicationName}"
-        
+        android:name="${applicationName}">
         <activity
             android:name=".MainActivity"
             android:exported="true"
