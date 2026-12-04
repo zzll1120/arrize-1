@@ -9,7 +9,7 @@
     <application
         android:label="arrizo_dashcam_pro"
         android:name="${applicationName}"
-        android:icon="@mipmap/ic_launcher">
+        
         <activity
             android:name=".MainActivity"
             android:exported="true"
